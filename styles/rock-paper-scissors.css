@@ -1,0 +1,47 @@
+body {
+  background-color: rgb(25, 25, 25);
+  color: white;
+  font-family: Arial;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+.content-container {
+  height: 500px;
+  width: 500px;
+  border: 1px dotted white;
+  padding: 10px;
+}
+.title {
+  font-size: 30px;
+  font-weight: bold;
+}
+.move-icon {
+  height: 50px;
+}
+.move-button {
+  /* background-color: rgb(25, 25, 25); */
+  background-color: transparent; /*makes it see-through*/
+  border: 3px solid white;
+  /* padding: 30px; usually we add padding, but here we are not using padding, because here the images have different sizes. here we will use height and width instead.  */
+  height: 120px;
+  width: 120px;
+  border-radius: 60px; /*set border radius= half of width or half of height, to make a circle.*/
+  margin-right: 10px;
+  cursor: pointer;
+}
+.result {
+  font-size: 25px;
+  font-weight: bold;
+  margin-top: 50px;
+}
+.moves {
+  margin-bottom: 55px;
+}
+.reset-score-button {
+  padding: 8px 15px;
+  border: none;
+  cursor: pointer;
+  font-size: 15px;
+}
